@@ -48,10 +48,10 @@ export default function Home() {
         transition={{ duration: 0.8 }}
       >
         <h1 className="text-5xl md:text-7xl font-extrabold mb-4">
-          Hello, I'm <span className="text-cyan-400">Jane Doe</span>.
+          Hello, I&apos;m <span className="text-cyan-400">Jane Doe</span>.
         </h1>
         <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-          I'm a frontend developer passionate about creating modern and interactive web applications.
+          I&apos;m a frontend developer passionate about creating modern and interactive web applications.
         </p>
       </motion.section>
 
